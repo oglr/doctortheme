@@ -1,0 +1,14 @@
+BACKUP POLICY (.aix)
+Last Updated: 2026-02-22 21:48:15
+
+When to back up:
+- Major UI/UX changes
+- Core script logic changes
+- Multi-file structural edits
+- SEO baseline changes
+
+Backup command:
+powershell -ExecutionPolicy Bypass -File aix/scripts/create_backup.ps1 -Reason "major-change"
+
+Output path pattern:
+aix/backups/backup_yyyyMMdd_HHmmss_reason.zip

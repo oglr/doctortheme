@@ -1,0 +1,47 @@
+PROJECT WALKTHROUGH (.aix)
+Project: doctor2
+Last Updated: 2026-02-22 22:18:16
+
+1) Project Purpose
+- Multi-page, responsive healthcare-themed website with strong SEO structure.
+- Pages: index, hakkimda, tedaviler, estetik, estetik-detay, iletisim, randevu.
+- Shared assets: css/style.css and js/main.js.
+
+2) Current Feature Set
+- Responsive Bootstrap UI with custom CSS language.
+- SEO metadata on pages (title, description, canonical, Open Graph, Twitter tags, JSON-LD).
+- Dynamic heading-based TOC support in js/main.js (for pages that use data-toc-target).
+- Before/after slider on estetik-detay page.
+- estetik-detay subcategories are TOC-style links without card-style explanation blocks.
+- estetik-detay includes a dedicated text content area between comparison/appointment blocks and subcategory list.
+- Multi-language UI support (TR/EN/DE/AR) via js/main.js.
+- Floating chatbot assistant via js/main.js.
+
+3) Important Content Decisions
+- estetik page is overview focused.
+- burun estetiği hierarchical detailed structure is placed under estetik-detay page.
+- randevu form is simplified (no branch/doctor selection).
+
+4) File/Folder Map
+- README.md: Repository documentation and onboarding notes.
+- index.html: Home and quick appointment.
+- hakkimda.html: About and model description.
+- tedaviler.html: Treatment overview and FAQ.
+- estetik.html: Aesthetic overview and cards.
+- estetik-detay.html: Nose aesthetic details + before/after + TOC and sub-sections.
+- iletisim.html: Contact info + contact form.
+- randevu.html: Appointment form.
+- css/style.css: Global styles and component styles.
+- js/main.js: Nav active state, reveal animations, forms, TOC, before/after slider, i18n, chatbot.
+- robots.txt / sitemap.xml: Technical SEO files.
+
+5) How To Continue From Another Device/Account
+- Open aix/context_memory.aix first.
+- Review aix/dialog_log.aix for latest prompt-response history.
+- Review aix/walkthrough.aix for architecture and decisions.
+- Use aix/scripts/create_backup.ps1 before major edits.
+
+6) Major Change Backup Rule
+- For major changes, run:
+  powershell -ExecutionPolicy Bypass -File aix/scripts/create_backup.ps1 -Reason "short-reason"
+- Backups are stored in aix/backups as timestamped zip files.

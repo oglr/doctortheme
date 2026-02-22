@@ -1,0 +1,33 @@
+CONTEXT MEMORY (.aix)
+Project: doctor2
+Last Updated: 2026-02-22 22:18:16
+
+A) Persistent User Requirements
+- Always maintain project walkthrough.
+- Keep every prompt and assistant response in .aix log files.
+- Keep context continuity files under project-local aix/ folder.
+- Create timestamped compressed backup in aix/backups for major changes.
+- If kimi/ appears, read and merge its intent/context into aix memory files.
+
+B) Kimi Folder Status
+- Not found as of 2026-02-22 22:06:48.
+
+C) Backup Registry
+- 2026-02-22 22:00:40 | aix/backups/backup_20260222_220040_aix-init.zip | reason: aix-init
+
+D) Current Architecture Snapshot
+- Pages: index.html, hakkimda.html, tedaviler.html, estetik.html, estetik-detay.html, iletisim.html, randevu.html
+- Shared style: css/style.css
+- Shared logic: js/main.js
+- SEO files: robots.txt, sitemap.xml
+- AIX continuity files: aix/*.aix
+
+E) Operational Procedure For Each New Prompt
+1. Read aix/dialog_log.aix + aix/context_memory.aix.
+2. Apply requested changes.
+3. Append new prompt/response entry to aix/dialog_log.aix.
+4. If major change, run backup script and update backup registry.
+5. Refresh walkthrough/context files if architecture changes.
+
+F) Latest Change Snapshot
+- README.md: Repo paylaşımı için proje dokümantasyonu eklendi.
